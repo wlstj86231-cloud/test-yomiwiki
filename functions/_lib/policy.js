@@ -5,7 +5,6 @@ import { terms } from './glossary.js';
 // Sister sites run by the same operator. Listed here (About) only, never in the site-wide footer.
 const sisterList = [
   ['직거래 사기 점검', 'https://scamreader.com/', '거래 전 사기 신호 확인'],
-  ['농기계 탁송 견적 비교', 'https://tripmarking.com/', '농기계 이동 준비와 견적 항목 정리'],
   ['거래 증빙 도우미', 'https://goatool.com/', '거래 사진·서류 정리'],
   ['농가 손익 계산기', 'https://www.reportools.com/', '판매 손익·정산 계산'],
   ['농기계 자산 수첩', 'https://megapureunasset.kr/', '농기계 기록과 보험 확인'],
